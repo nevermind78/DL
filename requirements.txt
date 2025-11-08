@@ -1,0 +1,42 @@
+# Core Data Science
+numpy==1.26.4
+pandas==2.2.3
+matplotlib==3.10.3
+scikit-learn==1.6.1
+scipy==1.12.0
+seaborn==0.13.2
+
+# PyTorch CUDA 12.1 (REMPLACER les lignes actuelles)
+torch==2.5.1+cu121
+torchvision==0.20.1+cu121
+torchaudio==2.5.1+cu121
+
+# PyTorch utilities
+torchinfo==1.8.0
+torchmetrics==1.8.2
+pytorch-lightning==2.5.6
+lightning-utilities==0.15.2
+
+# TensorFlow (compatible GPU/CPU)
+tensorflow==2.19.0
+keras==3.9.2
+
+# Computer Vision
+pillow==11.2.1
+scikit-image==0.25.2
+opencv-python==4.10.0.84
+albumentations==1.4.16
+
+# Utilities
+openml==0.15.1
+gdown==5.2.0
+streamlit==1.45.0
+mlxtend==0.23.4
+imbalanced-learn==0.13.0
+category_encoders==2.8.1
+
+# Jupyter
+jupyter==1.0.0
+jupyterlab==4.4.2
+ipywidgets==8.1.7
+tqdm==4.67.1
